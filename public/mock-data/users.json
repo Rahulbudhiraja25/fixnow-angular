@@ -1,0 +1,82 @@
+[
+  {
+    "id": "user-1",
+    "name": "Aarav Sharma",
+    "email": "aarav@fixnow.com",
+    "phone": "9876543210",
+    "password": "user123",
+    "role": "user",
+    "locationId": "loc-meerut",
+    "joinedAt": "2026-02-02T10:30:00.000Z"
+  },
+  {
+    "id": "user-2",
+    "name": "Priya Verma",
+    "email": "priya@fixnow.com",
+    "phone": "9899001122",
+    "password": "user123",
+    "role": "user",
+    "locationId": "loc-gurgaon",
+    "joinedAt": "2026-02-10T09:00:00.000Z"
+  },
+  {
+    "id": "user-3",
+    "name": "Rohan Malik",
+    "email": "rohan@fixnow.com",
+    "phone": "9811112233",
+    "password": "user123",
+    "role": "user",
+    "locationId": "loc-meerut",
+    "joinedAt": "2026-02-15T18:10:00.000Z"
+  },
+  {
+    "id": "user-4",
+    "name": "Sneha Kapoor",
+    "email": "sneha@fixnow.com",
+    "phone": "9810005566",
+    "password": "user123",
+    "role": "user",
+    "locationId": "loc-rohta",
+    "joinedAt": "2026-03-01T08:45:00.000Z"
+  },
+  {
+    "id": "user-5",
+    "name": "Vikram Saini",
+    "email": "vikram@fixnow.com",
+    "phone": "9822556677",
+    "password": "worker123",
+    "role": "user",
+    "locationId": "loc-gurgaon",
+    "joinedAt": "2026-01-18T14:20:00.000Z"
+  },
+  {
+    "id": "user-6",
+    "name": "Neha Singh",
+    "email": "neha@fixnow.com",
+    "phone": "9833445566",
+    "password": "worker123",
+    "role": "user",
+    "locationId": "loc-meerut",
+    "joinedAt": "2026-01-30T11:15:00.000Z"
+  },
+  {
+    "id": "user-7",
+    "name": "Imran Ali",
+    "email": "imran@fixnow.com",
+    "phone": "9844556677",
+    "password": "worker123",
+    "role": "user",
+    "locationId": "loc-rohta",
+    "joinedAt": "2026-02-05T16:05:00.000Z"
+  },
+  {
+    "id": "user-8",
+    "name": "Kavita Rana",
+    "email": "kavita@fixnow.com",
+    "phone": "9855667788",
+    "password": "worker123",
+    "role": "user",
+    "locationId": "loc-meerut",
+    "joinedAt": "2026-02-08T12:25:00.000Z"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "svc-plumbing",
+    "name": "Plumbing",
+    "icon": "PL",
+    "accentColor": "#1f6feb",
+    "description": "Leak repair, faucet fitting, pipe replacement, and water line support.",
+    "startingPrice": 399
+  },
+  {
+    "id": "svc-electrician",
+    "name": "Electrician",
+    "icon": "EL",
+    "accentColor": "#ff8c42",
+    "description": "Switchboards, fan installation, fittings, wiring diagnostics, and repairs.",
+    "startingPrice": 449
+  },
+  {
+    "id": "svc-cleaning",
+    "name": "Cleaning",
+    "icon": "CL",
+    "accentColor": "#00a98f",
+    "description": "Deep home cleaning, kitchen degreasing, and move-in or move-out support.",
+    "startingPrice": 799
+  },
+  {
+    "id": "svc-salon",
+    "name": "Salon At Home",
+    "icon": "SA",
+    "accentColor": "#d94680",
+    "description": "Beauty and grooming sessions at home with trained professionals.",
+    "startingPrice": 699
+  },
+  {
+    "id": "svc-carpentry",
+    "name": "Carpentry",
+    "icon": "CA",
+    "accentColor": "#8b5e3c",
+    "description": "Furniture assembly, wooden repairs, hinges, locks, and custom shelving.",
+    "startingPrice": 499
+  },
+  {
+    "id": "svc-appliance",
+    "name": "Appliance Repair",
+    "icon": "AR",
+    "accentColor": "#6b59ff",
+    "description": "Repair and installation for washing machines, microwaves, and chimneys.",
+    "startingPrice": 549
+  },
+  {
+    "id": "svc-ac",
+    "name": "AC Service",
+    "icon": "AC",
+    "accentColor": "#0a9396",
+    "description": "AC servicing, gas refill diagnostics, cleaning, and seasonal maintenance.",
+    "startingPrice": 599
+  }
+]

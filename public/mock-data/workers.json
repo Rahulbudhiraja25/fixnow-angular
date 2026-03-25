@@ -1,0 +1,74 @@
+[
+  {
+    "id": "worker-1",
+    "userId": "user-5",
+    "serviceIds": ["svc-plumbing", "svc-appliance"],
+    "experienceYears": 6,
+    "details": "Kitchen fittings, leakage repair, water filter installs, washing machine hookups.",
+    "headline": "Trusted plumbing and appliance specialist",
+    "active": true,
+    "status": "approved",
+    "rating": 4.8,
+    "jobsCompleted": 128,
+    "serviceAreaIds": ["loc-gurgaon"],
+    "currentLocation": {
+      "lat": 28.472,
+      "lng": 77.051
+    },
+    "updatedAt": "2026-03-24T12:10:00.000Z"
+  },
+  {
+    "id": "worker-2",
+    "userId": "user-6",
+    "serviceIds": ["svc-cleaning", "svc-salon"],
+    "experienceYears": 4,
+    "details": "Deep cleaning, move-in cleanups, bridal prep and party makeup support.",
+    "headline": "Quick turnaround with premium hygiene standards",
+    "active": true,
+    "status": "approved",
+    "rating": 4.7,
+    "jobsCompleted": 96,
+    "serviceAreaIds": ["loc-meerut", "loc-rohta"],
+    "currentLocation": {
+      "lat": 28.991,
+      "lng": 77.698
+    },
+    "updatedAt": "2026-03-24T13:30:00.000Z"
+  },
+  {
+    "id": "worker-3",
+    "userId": "user-7",
+    "serviceIds": ["svc-electrician", "svc-ac"],
+    "experienceYears": 3,
+    "details": "Home rewiring, switchboard repairs, AC servicing and preventive checks.",
+    "headline": "Applying for partner approval in Rohta",
+    "active": false,
+    "status": "pending",
+    "rating": 0,
+    "jobsCompleted": 0,
+    "serviceAreaIds": ["loc-rohta"],
+    "currentLocation": {
+      "lat": 28.944,
+      "lng": 77.641
+    },
+    "updatedAt": "2026-03-22T09:20:00.000Z"
+  },
+  {
+    "id": "worker-4",
+    "userId": "user-8",
+    "serviceIds": ["svc-carpentry", "svc-electrician"],
+    "experienceYears": 7,
+    "details": "Custom shelves, wooden repairs, fan installs, wiring checks and fixtures.",
+    "headline": "Fast onsite fixes with clean finishing",
+    "active": true,
+    "status": "approved",
+    "rating": 4.9,
+    "jobsCompleted": 152,
+    "serviceAreaIds": ["loc-meerut"],
+    "currentLocation": {
+      "lat": 28.979,
+      "lng": 77.712
+    },
+    "updatedAt": "2026-03-24T15:10:00.000Z"
+  }
+]

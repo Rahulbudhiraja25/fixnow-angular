@@ -1,0 +1,35 @@
+[
+  {
+    "id": "loc-meerut",
+    "name": "Meerut",
+    "state": "Uttar Pradesh",
+    "serviceable": true,
+    "coordinates": {
+      "lat": 28.9845,
+      "lng": 77.7064
+    },
+    "description": "Primary service cluster for central Meerut."
+  },
+  {
+    "id": "loc-rohta",
+    "name": "Rohta",
+    "state": "Uttar Pradesh",
+    "serviceable": true,
+    "coordinates": {
+      "lat": 28.9386,
+      "lng": 77.6374
+    },
+    "description": "Growing suburban service area connected to Meerut operations."
+  },
+  {
+    "id": "loc-gurgaon",
+    "name": "Gurgaon",
+    "state": "Haryana",
+    "serviceable": true,
+    "coordinates": {
+      "lat": 28.4595,
+      "lng": 77.0266
+    },
+    "description": "High-demand urban service zone for premium home services."
+  }
+]
